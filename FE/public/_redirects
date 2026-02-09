@@ -1,0 +1,5 @@
+# Netlify redirects file for SPA routing
+# All routes should fallback to index.html
+/*    /index.html   200
+
+
